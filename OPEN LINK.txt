@@ -1,0 +1,1017 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Oshu Enterprises</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;900&family=JetBrains+Mono:wght@400;500&family=Michroma&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="#top">
+        <span class="nav__logo">OE</span>
+        <span class="nav__name">
+          <span class="nav__name-word">Oshu</span>
+          <span class="nav__name-dot" aria-hidden="true"></span>
+          <span class="nav__name-word">Enterprises</span>
+        </span>
+      </a>
+
+      <div class="nav__search nav__search--inline">
+        <svg class="nav__search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path
+            d="M11 19a8 8 0 100-16 8 8 0 000 16zm10 2l-4.35-4.35"
+            stroke="currentColor"
+            stroke-width="1.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        <input type="search" placeholder="Part name, SKU, or model..." autocomplete="off" />
+        <button type="button" class="nav__search-go" aria-label="Submit search">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="nav__desktop-slot">
+        <div class="nav__backdrop" aria-hidden="true"></div>
+        <div id="primary-navigation" class="nav__panel" role="navigation" aria-label="Primary pages">
+          <div class="nav__panel-search">
+            <label class="sr-only" for="nav-drawer-search">Search parts</label>
+            <div class="nav__search nav__search--drawer">
+              <svg class="nav__search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M11 19a8 8 0 100-16 8 8 0 000 16zm10 2l-4.35-4.35"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <input id="nav-drawer-search" type="search" placeholder="Search parts..." autocomplete="off" />
+            </div>
+          </div>
+          <ul class="nav__links">
+            <li><a href="#top" class="is-active">Home</a></li>
+            <li><a href='/catalog'>Catalog</a></li>
+            <li><a href='/contact'>Contact</a></li>
+          </ul>
+        </div>
+        <div class="nav__utilities">
+          <button
+            type="button"
+            class="nav__icon-btn nav__cart-btn"
+            aria-label="Shopping cart, 2 items"
+            aria-expanded="false"
+            aria-controls="cart-drawer"
+          >
+            <svg class="nav__icon-svg" width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M9 22a1 1 0 100-2 1 1 0 000 2zm10 0a1 1 0 100-2 1 1 0 000 2zM1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span class="nav__badge">2</span>
+          </button>
+          <button type="button" class="nav__icon-btn" aria-label="Sign out">
+            <svg class="nav__icon-svg" width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+        <button type="button" class="nav__toggle" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="sr-only">Menu</span>
+          <span class="nav__toggle-lines" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </nav>
+
+    <header class="hero" id="top">
+      <div class="hero__bg" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__tagline">Oshu Enterprises Archive</p>
+        <h1 class="hero__title">
+          <span class="hero__title-line">Precision</span>
+          <span class="hero__title-line">
+            <span class="hero__title-accent">Parts</span> <span class="hero__title-rest">For</span>
+          </span>
+          <span class="hero__title-line">Machines</span>
+        </h1>
+        <p class="hero__sub">
+          High-performance motorcycle components.<br />
+          Engineered for speed, built for reliability.
+        </p>
+
+        <form class="hero__search" role="search" action="#" method="get">
+          <div class="hero__search-field">
+            <svg class="hero__search-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M11 19a8 8 0 100-16 8 8 0 000 16zm10 2l-4.35-4.35"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <input
+              type="search"
+              name="q"
+              placeholder="Search by Part Name, SKU, or Bike Model."
+              autocomplete="off"
+            />
+          </div>
+          <button type="submit" class="hero__search-btn" aria-label="Submit search">
+            <span class="hero__search-btn-label" aria-hidden="true">Search</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <a class="hero__scroll" href="#main">
+        <span>Scroll</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+    </header>
+
+    <main id="main" class="page-main" tabindex="-1">
+      <section class="categories" aria-labelledby="categories-heading">
+        <div class="categories__inner">
+          <div class="categories__header">
+            <h2 id="categories-heading" class="categories__title">Categories</h2>
+          </div>
+
+          <div class="categories__grid">
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5" />
+                  <path
+                    d="M12 1v2m0 18v2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+              <span class="categories__name">Engine Parts</span>
+              <span class="categories__count">120+ Parts</span>
+            </a>
+
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.5" />
+                  <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </span>
+              <span class="categories__name">Brakes</span>
+              <span class="categories__count">85+ Parts</span>
+            </a>
+
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 5v5M9 8l3-4 3 4M12 19v-5M9 16l3 4 3-4"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="categories__name">Suspension</span>
+              <span class="categories__count">64+ Parts</span>
+            </a>
+
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="categories__name">Electrical</span>
+              <span class="categories__count">93+ Parts</span>
+            </a>
+
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 9c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2M4 14c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2M4 19c2.5 0 2.5 2 5 2s2.5-2 5-2 2.5 2 5 2"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                </svg>
+              </span>
+              <span class="categories__name">Exhaust</span>
+              <span class="categories__count">47+ Parts</span>
+            </a>
+
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3l8 4v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V7l8-4z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="categories__name">Body &amp; Frame</span>
+              <span class="categories__count">156+ Parts</span>
+            </a>
+
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="categories__name">Drivetrain</span>
+              <span class="categories__count">72+ Parts</span>
+            </a>
+
+            <a class="categories__card" href="#">
+              <span class="categories__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3.5c-1 2.5-4 4-4 8a4 4 0 008 0c0-4-3-5.5-4-8zM7 17.5c-.5 1.2-2 2-2 3.5h4M17 17.5c.5 1.2 2 2 2 3.5h-4"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+              <span class="categories__name">Filters &amp; Fluids</span>
+              <span class="categories__count">108+ Parts</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="services" aria-labelledby="services-heading">
+        <div class="services__inner">
+          <header class="services__head">
+            <p class="services__eyebrow">Service Range</p>
+            <h2 id="services-heading" class="services__title">Our Services</h2>
+            <p class="services__subtitle">Everything you need for your bike in one place.</p>
+          </header>
+          <div class="services__grid">
+            <article class="services-card">
+              <div class="services-card__icon-wrap" aria-hidden="true">
+                <svg class="services-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path d="M3.27 6.96L12 12.01l8.73-5.05M12 22.08V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <div class="services-card__body">
+                <h3 class="services-card__title">Bike Spare Parts</h3>
+                <p class="services-card__text">
+                  High-quality genuine and aftermarket spare parts for all major bike brands.
+                </p>
+              </div>
+            </article>
+            <article class="services-card">
+              <div class="services-card__icon-wrap" aria-hidden="true">
+                <svg class="services-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M4 14h4M10 10h4M16 6h4M4 21v-5M12 21v-9M20 21v-3"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path d="M4 10V3M12 8V3M20 12V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="services-card__body">
+                <h3 class="services-card__title">Bike Accessories</h3>
+                <p class="services-card__text">
+                  Stylish and durable accessories including lights, mirrors, guards, and more.
+                </p>
+              </div>
+            </article>
+            <article class="services-card">
+              <div class="services-card__icon-wrap" aria-hidden="true">
+                <svg class="services-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M12 3C7 3 3 7.25 3 12v5h18v-5c0-4.75-4-9-9-9z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M6 17c0 2 2.75 3.25 6 3.25S18 19 18 17"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                  />
+                  <path d="M9 10h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+              </div>
+              <div class="services-card__body">
+                <h3 class="services-card__title">Helmet Collection</h3>
+                <p class="services-card__text">
+                  Premium helmets with modern safety and stylish designs.
+                </p>
+              </div>
+            </article>
+            <article class="services-card">
+              <div class="services-card__icon-wrap" aria-hidden="true">
+                <svg class="services-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none">
+                  <path
+                    d="M13 2L3 14h8l-1 8 10-12h-8l1-8z"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+              <div class="services-card__body">
+                <h3 class="services-card__title">Performance Upgrades</h3>
+                <p class="services-card__text">
+                  Upgrade your bike with quality exhausts, filters, brake systems, and tuning parts.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="featured" aria-labelledby="featured-heading">
+        <div class="featured__inner">
+          <header class="featured__head">
+            <p class="featured__eyebrow">Component Matrix</p>
+            <h2 id="featured-heading" class="featured__title">Featured Parts</h2>
+            <a class='featured__view' href='/catalog'>
+              View all
+              <span class="featured__view-arrow" aria-hidden="true">→</span>
+            </a>
+          </header>
+
+          <div class="featured__grid">
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Brembo_motorcycle_brake.jpg"
+                    alt="Motorcycle disc brake with Brembo caliper"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">BRK-CAL-001</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--green" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">34</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Brakes</p>
+                  <h3 class="featured-card__name">High-Performance Brake Caliper Kit</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices featured-card__prices--sale">
+                      <span class="featured-card__was">Rs. 4,530</span>
+                      <span class="featured-card__now">Rs. 3,851</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--discount" aria-label="15 percent off">-15%</span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/0/02/Piston_and_Conn-rod_for_NISSAN_VQ35DE_by_HKS_01.jpg"
+                    alt="Forged pistons and connecting rods"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">ENG-PST-042</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--green" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">18</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Engine Parts</p>
+                  <h3 class="featured-card__name">Forged Piston Assembly Set</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices featured-card__prices--sale">
+                      <span class="featured-card__was">Rs. 138,917</span>
+                      <span class="featured-card__now">Rs. 125,025</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--discount" aria-label="10 percent off">-10%</span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/e/e4/BMW_R50_fork_%281959%29.jpg"
+                    alt="Classic BMW motorcycle front fork"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">SUS-FRK-088</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--green" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">7</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Suspension</p>
+                  <h3 class="featured-card__name">Inverted Front Fork Assembly</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices">
+                      <span class="featured-card__now">Rs. 392,597</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--plus">
+                      <span class="sr-only">Add to cart</span>
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Motorcycle_chain.jpg"
+                    alt="Motorcycle drive chain close-up"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">DRV-CHN-520</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--orange" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">28</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Drivetrain</p>
+                  <h3 class="featured-card__name">520 Gold Chain &amp; Sprocket Kit</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices featured-card__prices--sale">
+                      <span class="featured-card__was">Rs. 57,377</span>
+                      <span class="featured-card__now">Rs. 45,902</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--discount" aria-label="20 percent off">-20%</span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/9/96/Motorcycle_exhaust_with_multiple_holes_%28cropped%29.jpeg"
+                    alt="Motorcycle exhaust pipe detail"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">EXH-TI-442</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--green" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">9</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Exhaust</p>
+                  <h3 class="featured-card__name">Titanium Full Exhaust System</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices featured-card__prices--sale">
+                      <span class="featured-card__was">Rs. 664,397</span>
+                      <span class="featured-card__now">Rs. 631,177</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--discount" aria-label="5 percent off">-5%</span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/f/fd/BMW_R32_headlight_Bosch_2023-02-23.jpg"
+                    alt="Vintage BMW motorcycle headlamp"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">ELC-HLP-331</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--orange" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">15</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Electrical</p>
+                  <h3 class="featured-card__name">LED Projector Headlamp Assembly</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices">
+                      <span class="featured-card__now">Rs. 105,697</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--plus">
+                      <span class="sr-only">Add to cart</span>
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/7/75/Ram_air_cleaner.jpg"
+                    alt="Performance ram-air intake air cleaner housing"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">FLT-AIR-902</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--green" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">41</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Filters &amp; Fluids</p>
+                  <h3 class="featured-card__name">High-Flow Performance Air Filter</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices featured-card__prices--sale">
+                      <span class="featured-card__was">Rs. 24,157</span>
+                      <span class="featured-card__now">Rs. 18,118</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--discount" aria-label="25 percent off">-25%</span>
+                  </div>
+                </div>
+              </a>
+            </article>
+
+            <article class="featured-card">
+              <a href="#" class="featured-card__link">
+                <div class="featured-card__media">
+                  <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/7/72/2007_Sturgis_Motorcycle_Rally%2C_Fairing_with_skulls.jpg"
+                    alt="Custom motorcycle fairing"
+                    width="640"
+                    height="480"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <span class="featured-card__sku">BDY-CF-119</span>
+                  <span class="featured-card__stat">
+                    <span class="featured-card__dot featured-card__dot--orange" aria-hidden="true"></span>
+                    <span class="featured-card__stat-num">3</span>
+                  </span>
+                </div>
+                <div class="featured-card__body">
+                  <p class="featured-card__cat">Body &amp; Frame</p>
+                  <h3 class="featured-card__name">Carbon Fiber Upper Fairing Panel</h3>
+                  <div class="featured-card__foot">
+                    <div class="featured-card__prices">
+                      <span class="featured-card__now">Rs. 166,097</span>
+                    </div>
+                    <span class="featured-card__badge featured-card__badge--plus">
+                      <span class="sr-only">Add to cart</span>
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                        <path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      </svg>
+                    </span>
+                  </div>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <div class="about__inner">
+          <div class="about__shell">
+            <div class="about__mosaic">
+              <figure class="about__mosaic-tall">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/e/e4/BMW_R50_fork_%281959%29.jpg"
+                  alt="Classic motorcycle front fork assembly"
+                  width="600"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+              <div class="about__badge">
+                <span class="about__badge-kicker"><span class="about__badge-plus">+</span>10 Years</span>
+                <span class="about__badge-label">Experience</span>
+              </div>
+              <figure class="about__mosaic-small">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Brembo_motorcycle_brake.jpg"
+                  alt="Motorcycle brake caliper detail"
+                  width="640"
+                  height="480"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </div>
+
+            <div class="about__content">
+              <p class="about__eyebrow">About us</p>
+              <h2 id="about-heading" class="about__title">
+                What drives<br />
+                oshu enterprises
+              </h2>
+              <div class="about__copy">
+                <p>
+                  Oshu Enterprises is built for riders who want dependable components, honest advice, and a catalog curated
+                  for real motorcycles—not generic shelf filler.
+                </p>
+                <p>
+                  We source <strong>genuine and quality aftermarket</strong> spare parts, accessories, helmets, and
+                  performance upgrades so you can maintain, personalize, or upgrade with confidence—backed by
+                  <strong>fitment clarity</strong>, <strong>stock visibility</strong>, and responsive support.
+                </p>
+              </div>
+              <p class="about__contact-hint">
+                Questions about a part or your build?
+                <a href="mailto:oshuenterprise@gmail.com">oshuenterprise@gmail.com</a>
+                ·
+                <a href="tel:+94741965598">+94 74 196 55 98</a>
+		<bathalagoda lake road,dehelhamuwa,ibbagamuwa</a>
+              </p>
+              <a class='about__cta' href='/contact'>
+                <span class="about__cta-text">Read more</span>
+                <span class="about__cta-icon" aria-hidden="true">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-heading">
+        <div class="faq__inner">
+          <header class="faq__head">
+            <p class="faq__eyebrow">Support</p>
+            <h2 id="faq-heading" class="faq__title">Frequently asked questions</h2>
+            <p class="faq__subtitle">Quick answers about ordering, parts, and how we work.</p>
+          </header>
+          <div class="faq__list">
+            <details class="faq-item">
+              <summary class="faq-item__summary">
+                <span class="faq-item__question">Do you deliver across Sri Lanka?</span>
+                <span class="faq-item__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-item__body">
+                <p>
+                  Yes. We arrange delivery island-wide. Shipping time and rates depend on your location and the size of
+                  the order—contact us with your address and cart for a clear quote.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary">
+                <span class="faq-item__question">Are your parts OEM, genuine, or aftermarket?</span>
+                <span class="faq-item__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-item__body">
+                <p>
+                  We carry a mix of <strong>genuine</strong> lines and carefully selected <strong>aftermarket</strong>
+                  alternatives. Each listing is labeled so you know what you’re buying before you check out.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary">
+                <span class="faq-item__question">How do I confirm fitment for my bike?</span>
+                <span class="faq-item__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-item__body">
+                <p>
+                  Share your <strong>make, model, year, and VIN or engine code</strong> where possible. We’ll
+                  cross-check SKU and mounting notes before we ship so you don’t receive a near-miss.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary">
+                <span class="faq-item__question">What payment methods do you accept?</span>
+                <span class="faq-item__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-item__body">
+                <p>
+                  We support common local options including bank transfer and major cards where available. Final
+                  payment steps are confirmed when you place your order or reach out for a pro-forma invoice.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary">
+                <span class="faq-item__question">Can I return or exchange a part?</span>
+                <span class="faq-item__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-item__body">
+                <p>
+                  Unopened, resellable items in original packaging may be returned within the window stated on your
+                  invoice. Electrical items, helmets, and special-order lines are often <strong>final sale</strong>—ask
+                  us first if you’re unsure.
+                </p>
+              </div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-item__summary">
+                <span class="faq-item__question">How do I track my order?</span>
+                <span class="faq-item__icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+              </summary>
+              <div class="faq-item__body">
+                <p>
+                  After dispatch we share <strong>courier reference or tracking</strong> details by SMS or email. If you
+                  haven’t received an update within the promised window, ping us with your order number and we’ll chase
+                  it down.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <div class="site-footer__top">
+          <div class="site-footer__col site-footer__col--brand">
+            <a class="site-footer__brand" href="#top">
+              <span class="site-footer__mark">OE</span>
+              <span class="site-footer__wordmark">
+                <span class="site-footer__wordmark-a">Oshu</span>
+                <span class="site-footer__wordmark-dot" aria-hidden="true"></span>
+                <span class="site-footer__wordmark-b">Enterprises</span>
+              </span>
+            </a>
+            <p class="site-footer__tagline">
+              Premium motorcycle spare parts. Precision engineered for peak performance.
+            </p>
+          </div>
+
+          <div class="site-footer__col">
+            <h2 class="site-footer__heading">Navigation</h2>
+            <ul class="site-footer__links">
+              <li><a href="#top">Home</a></li>
+              <li><a href='/catalog'>Catalog</a></li>
+              <li><a href='/contact'>Contact</a></li>
+              <li><a href="#about">About</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__col">
+            <h2 class="site-footer__heading">Support</h2>
+            <ul class="site-footer__links">
+              <li>
+                <a href="mailto:oshuenterprise@gmail.com">oshuenterprise@gmail.com</a>
+              </li>
+              <li>
+                <a href="tel:+94741965598">+94 74 196 55 98</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="site-footer__bottom">
+          <p class="site-footer__legal">© 2022 OSHU ENTERPRISES. ALL RIGHTS RESERVED.</p>
+          <p class="site-footer__version">V2.0.1</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="cart-drawer" id="cart-drawer" aria-hidden="true">
+      <div class="cart-drawer__backdrop"></div>
+      <aside
+        class="cart-drawer__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="cart-drawer-title"
+      >
+        <header class="cart-drawer__header">
+          <div class="cart-drawer__header-main">
+            <svg class="cart-drawer__title-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M9 22a1 1 0 100-2 1 1 0 000 2zm10 0a1 1 0 100-2 1 1 0 000 2zM1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"
+                stroke="currentColor"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <h2 id="cart-drawer-title" class="cart-drawer__title">
+              <span class="cart-drawer__title-word">Cart</span>
+              <span class="cart-drawer__title-count">(2)</span>
+            </h2>
+          </div>
+          <button type="button" class="cart-drawer__close" aria-label="Close cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" />
+            </svg>
+          </button>
+        </header>
+
+        <div class="cart-drawer__scroll">
+          <ul class="cart-drawer__list">
+            <li class="cart-drawer__item" data-unit-price="166097">
+              <div class="cart-drawer__thumb">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/7/72/2007_Sturgis_Motorcycle_Rally%2C_Fairing_with_skulls.jpg"
+                  alt=""
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="cart-drawer__detail">
+                <p class="cart-drawer__sku">BDY-CFB-012</p>
+                <h3 class="cart-drawer__name">Carbon Fiber Upper Fairing Panel</h3>
+                <p class="cart-drawer__line-price">Rs. 166,097</p>
+                <div class="cart-drawer__item-actions">
+                  <div class="cart-drawer__qty" aria-label="Quantity">
+                    <button type="button" class="cart-drawer__qty-btn" data-qty="-1" aria-label="Decrease quantity">
+                      −
+                    </button>
+                    <span class="cart-drawer__qty-num">1</span>
+                    <button type="button" class="cart-drawer__qty-btn" data-qty="1" aria-label="Increase quantity">
+                      +
+                    </button>
+                  </div>
+                  <button type="button" class="cart-drawer__remove" aria-label="Remove Carbon Fiber Upper Fairing Panel">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path
+                        d="M3 6h18M8 6V4h8v2m2 0v14a2 2 0 01-2 2H8a2 2 0 01-2-2V6h12zM10 11v6M14 11v6"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+
+            <li class="cart-drawer__item" data-unit-price="392597">
+              <div class="cart-drawer__thumb">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/e/e4/BMW_R50_fork_%281959%29.jpg"
+                  alt=""
+                  width="80"
+                  height="80"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="cart-drawer__detail">
+                <p class="cart-drawer__sku">SUS-FRK-088</p>
+                <h3 class="cart-drawer__name">Inverted Front Fork Assembly</h3>
+                <p class="cart-drawer__line-price">Rs. 392,597</p>
+                <div class="cart-drawer__item-actions">
+                  <div class="cart-drawer__qty" aria-label="Quantity">
+                    <button type="button" class="cart-drawer__qty-btn" data-qty="-1" aria-label="Decrease quantity">
+                      −
+                    </button>
+                    <span class="cart-drawer__qty-num">1</span>
+                    <button type="button" class="cart-drawer__qty-btn" data-qty="1" aria-label="Increase quantity">
+                      +
+                    </button>
+                  </div>
+                  <button type="button" class="cart-drawer__remove" aria-label="Remove Inverted Front Fork Assembly">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path
+                        d="M3 6h18M8 6V4h8v2m2 0v14a2 2 0 01-2 2H8a2 2 0 01-2-2V6h12zM10 11v6M14 11v6"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+          </ul>
+
+          <p class="cart-drawer__empty" hidden>Your cart is empty.</p>
+        </div>
+
+        <footer class="cart-drawer__footer">
+          <div class="cart-drawer__subtotal-row">
+            <span class="cart-drawer__subtotal-label">Subtotal</span>
+            <span class="cart-drawer__subtotal-value">Rs. 558,694</span>
+          </div>
+          <button type="button" class="cart-drawer__checkout">Checkout</button>
+        </footer>
+      </aside>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
